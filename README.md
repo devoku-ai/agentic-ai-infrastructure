@@ -178,6 +178,18 @@ The line to look for is where the provider stops. Some hosts give you a machine 
 
 The agents keep working with your laptop closed. The computer sizes, regions and limits change, so check the [pricing page](https://www.devoku.com/pricing/) before you plan around a number. The pricing page lists three computer sizes, checked 2026-12-21: Beginner with 2 vCPU, 4 GB and 50 GB of disk, Pro with 3 vCPU, 8 GB and 100 GB, and Beast with 6 vCPU, 32 GB and 200 GB. It also offers a Europe option that guarantees an EU server and costs more. The FAQ lists four regions (Frankfurt, San Jose, New York and Singapore) and a default of 5 computers per user that can be raised on request. Use [the job examples](https://www.devoku.com/use-cases/) to pick a first workload.
 
+<p align="center">
+  <img src="assets/two-agents-sidebar.png" alt="The Devoku workforce list showing two test agents, Price watcher and Price logger, with a usage strip below it showing CPU, memory and storage in use." width="380" />
+</p>
+
+*Two test agents in one workspace. The strip underneath shows CPU, memory and storage in use.*
+
+<p align="center">
+  <img src="assets/two-agents-runs.png" alt="A chat with the agent Price logger. Every 10 minutes an Automator triggered a message line appears, followed by the agent replying with the current time and the word ok." width="760" />
+</p>
+
+*One of the test agents on a 10 minute schedule. The Automator wakes it each time and it replies with the time.*
+
 ## Agentic AI infrastructure as a service: questions for a vendor
 
 When you compare agentic AI infrastructure as a service, the demo is the least informative part. Put these questions to every vendor on the list and write the answers down.
