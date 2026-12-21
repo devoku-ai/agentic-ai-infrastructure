@@ -1,0 +1,16 @@
+{
+  "agents": [
+    { "name": "invoice-chaser",     "group": "acme",   "cpu": 0.5, "ram_gb": 1.0, "disk_gb": 5,  "browser": false, "duty": 0.10 },
+    { "name": "quote-drafter",      "group": "acme",   "cpu": 0.5, "ram_gb": 1.5, "disk_gb": 5,  "browser": false, "duty": 0.15 },
+    { "name": "inbox-router",       "group": "acme",   "cpu": 0.3, "ram_gb": 0.8, "disk_gb": 2,  "browser": false, "duty": 0.40 },
+    { "name": "price-watcher",      "group": "acme",   "cpu": 0.5, "ram_gb": 1.0, "disk_gb": 10, "browser": true,  "duty": 0.20 },
+    { "name": "crm-updater",        "group": "acme",   "cpu": 0.4, "ram_gb": 1.0, "disk_gb": 3,  "browser": false, "duty": 0.25 },
+    { "name": "portal-reconciler",  "group": "acme",   "cpu": 0.8, "ram_gb": 2.0, "disk_gb": 15, "browser": true,  "duty": 0.30 },
+    { "name": "ads-reporter",       "group": "northco","cpu": 0.5, "ram_gb": 1.2, "disk_gb": 8,  "browser": false, "duty": 0.10 },
+    { "name": "lead-enricher",      "group": "northco","cpu": 0.6, "ram_gb": 1.5, "disk_gb": 6,  "browser": true,  "duty": 0.35 },
+    { "name": "support-tagger",     "group": "northco","cpu": 0.3, "ram_gb": 0.8, "disk_gb": 2,  "browser": false, "duty": 0.50 },
+    { "name": "stock-reorderer",    "group": "northco","cpu": 0.4, "ram_gb": 1.0, "disk_gb": 4,  "browser": false, "duty": 0.05 },
+    { "name": "research-digest",    "group": "northco","cpu": 1.0, "ram_gb": 3.0, "disk_gb": 20, "browser": true,  "duty": 0.20 },
+    { "name": "renewal-tracker",    "group": "northco","cpu": 0.3, "ram_gb": 0.8, "disk_gb": 2,  "browser": false, "duty": 0.05 }
+  ]
+}

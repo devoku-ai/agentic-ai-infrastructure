@@ -1,0 +1,11 @@
+{
+  "note": "Example catalog. The prices are made up units per month, replace them with the real price list of the provider you are comparing.",
+  "headroom": 0.25,
+  "browser_overhead": { "cpu": 0.5, "ram_gb": 1.5 },
+  "sizes": [
+    { "name": "S",  "cpu": 2, "ram_gb": 4,  "disk_gb": 50,  "price": 30 },
+    { "name": "M",  "cpu": 3, "ram_gb": 8,  "disk_gb": 100, "price": 70 },
+    { "name": "L",  "cpu": 6, "ram_gb": 32, "disk_gb": 200, "price": 150 },
+    { "name": "XL", "cpu": 8, "ram_gb": 64, "disk_gb": 300, "price": 260 }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "agentic-ai-infrastructure",
+  "version": "1.0.0",
+  "description": "Capacity planner for fleets of AI agents: pack agents onto computers, price the fleet and watch cost per agent as it scales. No dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test tests/",
+    "plan": "node plan.mjs fleet.example.json computers.example.json",
+    "scale": "node scale.mjs computers.example.json"
+  }
+}
