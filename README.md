@@ -292,6 +292,7 @@ agentic-ai-infrastructure/
 - [agentic-ai-governance](https://github.com/devoku-ai/agentic-ai-governance): check an agent action log against a permission policy and score the controls.
 - [always-on-ai-agents](https://github.com/devoku-ai/always-on-ai-agents): count the runs your laptop or VPS cost you.
 - [autonomous-ai-agents](https://github.com/devoku-ai/autonomous-ai-agents): rate which agent jobs have earned their autonomy.
+- [ai-agent-dashboard](https://github.com/devoku-ai/ai-agent-dashboard): set up one screen for every agent, with a run board for late jobs.
 
 ## Contributing
 
